@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informes de Proyecciones — HRI Multi-Strategy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Libre+Caslon+Display&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-wordmark" aria-label="HRI">HRI</span>
+        <span class="brand-divider"></span>
+        <div class="brand-text">
+          <span class="brand-name">HR Inversiones</span>
+          <span class="brand-sub">HRI Multi-Strategy</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html#resumen">Resumen</a>
+        <a href="index.html#rendimiento">Rendimiento</a>
+        <a href="estrategias.html">Estrategias</a>
+        <a href="informes.html" class="active">Informes</a>
+      </nav>
+
+      <div class="nav-actions">
+        <span id="sessionBadge" class="session-badge">
+          <span class="dot"></span>
+          <span id="sessionUser">Inversionista</span>
+        </span>
+        <button id="logoutBtn" class="btn btn-outline btn-sm" style="display: none;">Salir</button>
+        <button class="btn btn-primary btn-sm nav-login-btn" data-open-login>Acceso Inversionistas</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="reports-hero">
+      <div class="container">
+        <span class="eyebrow">Investigación Económica · Solo Proyecciones</span>
+        <h1>Informes Trimestrales</h1>
+        <p>
+          Dashboards interactivos de análisis macroeconómico y proyecciones de mercado elaborados por <strong>HR Inversiones</strong>. Esta sección no contiene reportes de rendimiento ni estados de cuenta.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-pills">
+            <button class="filter-pill active" data-filter="all">Todos</button>
+            <button class="filter-pill" data-filter="2027">2027</button>
+            <button class="filter-pill" data-filter="2026">2026</button>
+          </div>
+          <a href="index.html" class="btn btn-outline btn-sm">← Volver al inicio</a>
+        </div>
+
+        <div class="reports-grid">
+          <article class="report-card" data-year="2027" style="border-top-color: #0b1b2e;">
+            <div>
+              <div class="report-meta">
+                <span>Anual · 2027</span>
+              </div>
+              <h3>Perspectivas Bursátiles 2027</h3>
+              <p>
+                Investigación estratégica de inversiones y escenarios de mercado para el año bursátil 2027.
+              </p>
+            </div>
+            <div class="report-footer">
+              <span>HTML Interactivo</span>
+              <a href="informes/Perspectivas_2027.html" class="btn btn-primary btn-sm">Abrir informe →</a>
+            </div>
+          </article>
+
+          <article class="report-card" data-year="2026">
+            <div>
+              <div class="report-meta">
+                <span>Q4 · 2026</span>
+              </div>
+              <h3>Informe Estratégico Global Q4 2026</h3>
+              <p>
+                Análisis macroeconómico y de mercados financieros con corte al 30 de diciembre de 2026.
+              </p>
+            </div>
+            <div class="report-footer">
+              <span>Corte 30-12-2026</span>
+              <a href="informes/Informe_Q4_2026.html" class="btn btn-primary btn-sm">Abrir informe →</a>
+            </div>
+          </article>
+
+          <article class="report-card" data-year="2026">
+            <div>
+              <div class="report-meta">
+                <span>Q3 · 2026</span>
+              </div>
+              <h3>Informe Estratégico Global Q3 2026</h3>
+              <p>
+                Perspectivas macro globales, valoraciones sectoriales y escenarios del tercer trimestre de 2026.
+              </p>
+            </div>
+            <div class="report-footer">
+              <span>3T 2026</span>
+              <a href="informes/Informe_Q3_2026.html" class="btn btn-primary btn-sm">Abrir informe →</a>
+            </div>
+          </article>
+
+          <article class="report-card" data-year="2026">
+            <div>
+              <div class="report-meta">
+                <span>Q2 · 2026</span>
+              </div>
+              <h3>Informe Estratégico Global Q2 2026</h3>
+              <p>
+                Actualización de proyecciones económicas y dinámica de mercados al 30 de junio de 2026.
+              </p>
+            </div>
+            <div class="report-footer">
+              <span>Corte 30-06-2026</span>
+              <a href="informes/Informe_Q2_2026.html" class="btn btn-primary btn-sm">Abrir informe →</a>
+            </div>
+          </article>
+
+          <article class="report-card" data-year="2026">
+            <div>
+              <div class="report-meta">
+                <span>Q1 · 2026</span>
+              </div>
+              <h3>Informe Estratégico Global Q1 2026</h3>
+              <p>
+                Análisis macroeconómico global, economía y mercados financieros del primer trimestre de 2026.
+              </p>
+            </div>
+            <div class="report-footer">
+              <span>1T 2026</span>
+              <a href="informes/Informe_Q1_2026.html" class="btn btn-primary btn-sm">Abrir informe →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">
+            <span class="footer-wordmark" aria-label="HRI">HRI</span>
+            <span class="footer-brand-divider"></span>
+            <div class="footer-brand-text">
+              <span class="footer-brand-name">HR Inversiones</span>
+              <span class="footer-brand-sub">HRI Multi-Strategy</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Portal privado de seguimiento estratégico, arquitectura de mandatos e investigación macroeconómica reservado exclusivamente para inversionistas partícipes del fondo.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Navegación</div>
+          <ul class="footer-links">
+            <li><a href="index.html#resumen">Resumen del fondo</a></li>
+            <li><a href="index.html#rendimiento">Rendimiento histórico</a></li>
+            <li><a href="estrategias.html">Estrategias</a></li>
+            <li><a href="informes.html">Informes trimestrales</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Atención a Partícipes</div>
+          <ul class="footer-links">
+            <li><a href="index.html#acceso-privado">Acceso Inversionistas</a></li>
+            <li><a href="informes/Perspectivas_2027.html">Perspectivas Bursátiles 2027</a></li>
+            <li><a href="informes/Informe_Q4_2026.html">Informe Estratégico Q4 2026</a></li>
+            <li style="color:#94a3b8; font-size:12.5px;">Uso estrictamente confidencial</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">© 2026 HR Inversiones · HRI Multi-Strategy</div>
+        <div class="disclaimer">
+          Información dirigida exclusivamente a clientes e inversionistas actuales de HR Inversiones. Prohibida su reproducción o distribución a terceros sin autorización previa. Los rendimientos pasados no garantizan resultados futuros y el material adjunto no constituye oferta pública de valores.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Login -->
+  <div id="loginModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="login-card">
+      <button id="loginClose" class="login-close" aria-label="Cerrar">&times;</button>
+      <div class="login-header">
+        <div>
+          <div class="login-eyebrow">HR Inversiones · Private Access</div>
+          <div id="loginTitle" class="login-title">HRI MULTI-STRATEGY</div>
+        </div>
+        <div class="login-wordmark" aria-label="HRI">HRI</div>
+      </div>
+
+      <div class="login-body">
+        <form id="loginForm" autocomplete="off">
+          <div class="form-field">
+            <label for="usuario">Usuario</label>
+            <input type="text" id="usuario" name="usuario" placeholder="ID de inversionista o correo" required />
+          </div>
+          <div class="form-field">
+            <label for="password">Contraseña</label>
+            <input type="password" id="password" name="password" placeholder="••••••••••" required />
+          </div>
+          <button type="submit" class="login-submit">Ingresar</button>
+          <div id="loginError" class="login-error"></div>
+        </form>
+      </div>
+
+      <div class="login-footer">
+        <span>HRI MULTI-STRATEGY</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
