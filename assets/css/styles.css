@@ -516,12 +516,60 @@ section:nth-of-type(even) {
 .marot-chart-wrap {
   width: 100%;
   overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
 }
 
 .marot-chart-wrap svg {
   width: 100%;
   height: auto;
   display: block;
+}
+
+.chart-tooltip {
+  position: absolute;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 9px 13px;
+  box-shadow: 0 8px 24px rgba(11, 27, 46, 0.14);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--bg-navy);
+  min-width: 168px;
+  z-index: 20;
+  opacity: 0;
+  transition: opacity 0.12s ease;
+}
+
+.chart-tooltip.visible {
+  opacity: 1;
+}
+
+.chart-tooltip-date {
+  color: var(--text-muted);
+  font-size: 10.5px;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.chart-tooltip-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  font-size: 11.5px;
+}
+
+.chart-tooltip-val {
+  font-weight: 700;
+  color: var(--accent-emerald);
+}
+
+.chart-tooltip-val.neg {
+  color: #dc2626;
 }
 
 .marot-legend {
